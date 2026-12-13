@@ -1,5 +1,10 @@
 # PRTrim
 
+[![CI](https://github.com/solcat1007/pr-trim/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/pr-trim/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Premiere Pro 缓存清理与项目优化工具（v2.0，Windows / macOS / Linux，Python + tkinter）。
 
 ## 功能
